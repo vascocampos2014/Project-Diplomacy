@@ -18,7 +18,7 @@ short_description: Ask in Portuguese how the Portuguese Parliament voted
 
 # VotoClaro RAG API
 
-This is the question-answering backend of **[VotoClaro](https://project-diplomacy-votoclaro.vercel.app)**, a
+This is the question-answering backend of **[VotoClaro](https://votoclaro.vercel.app)**, a
 non-partisan app that shows how the Portuguese Parliament (Assembleia da República) votes.
 
 Ask a question in plain Portuguese, such as *"Quem votou contra a eliminação das portagens da A1?"*. The API

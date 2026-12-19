@@ -1,6 +1,6 @@
 # VotoClaro
 
-**See how the Portuguese Parliament votes, in seconds.** · [Live app →](https://project-diplomacy-votoclaro.vercel.app)
+**See how the Portuguese Parliament votes, in seconds.** · [Live app →](https://votoclaro.vercel.app)
 
 VotoClaro is a non-partisan app for young voters (16–30) that turns the official records of the Assembleia da República into something anyone can read. It shows every recent vote, whether it passed, and how each party voted, with no editorial spin. You can also ask questions in plain Portuguese and get answers that cite the actual bills.
 
